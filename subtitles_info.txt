@@ -1,0 +1,18 @@
+# Subtitles for [Toonworld4all] Oddballs S01E08 1080p HEVC 10bit NF WEB-DL [Hindi-Eng] DD5.1 ESub
+
+Language: eng
+Title: SDH
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/44e629d86029fa09c0ad67128fc2392f.ass
+Filename: 10fade5467060b5f_eng_0.ass
+
+--------------------------------------------------------------------------------
+
+Language: jpn
+Title: Subtitle 2
+Format: ass (ass)
+URL: https://user-images.lasyhost.tech/subtitles/8341c27d5889d362ee15b5ff2f157ebf.ass
+Filename: 8800f517e8c9daaa_jpn_1.ass
+
+--------------------------------------------------------------------------------
+
